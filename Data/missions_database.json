@@ -1,0 +1,69 @@
+{
+  "curatedMissions": [
+    {
+      "missionId": 1,
+      "title": "The Missing Semicolon",
+      "realm": "JavaKingdom",
+      "level": 1,
+      "language": "Java",
+      "bugCount": 1,
+      "buggyCode": "System.out.println(\"Hello World\")",
+      "solutionRegex": "System\\.out\\.println\\(\\s*\"Hello World\"\\s*\\);",
+      "hint": "Check the end of line 1 for a missing semicolon ';'",
+      "xp": 100,
+      "gold": 50
+    },
+    {
+      "missionId": 2,
+      "title": "Fixing the Price Subtraction",
+      "realm": "JavaKingdom",
+      "level": 2,
+      "language": "Java",
+      "bugCount": 1,
+      "buggyCode": "int total = price - tax;",
+      "solutionRegex": "int\\s+total\\s*=\\s*price\\s*\\+\\s*tax;",
+      "hint": "Tax should be added to the price, not subtracted.",
+      "xp": 150,
+      "gold": 75
+    },
+    {
+      "missionId": 500,
+      "title": "Java Bug Emperor Confrontation",
+      "realm": "JavaKingdom",
+      "level": 500,
+      "language": "Java",
+      "bugCount": 5,
+      "boss": "Java Bug Emperor",
+      "xp": 25000,
+      "gold": 10000,
+      "rewardTitle": "Java Master",
+      "rewardWeapon": "Java Compiler Sword"
+    },
+    {
+      "missionId": 1000,
+      "title": "Python Shadow Serpent Climax",
+      "realm": "PythonRealm",
+      "level": 1000,
+      "language": "Python",
+      "bugCount": 8,
+      "boss": "Python Shadow Serpent",
+      "xp": 50000,
+      "gold": 25000,
+      "rewardTitle": "Python Grandmaster",
+      "rewardWeapon": "Python Serpent Staff"
+    },
+    {
+      "missionId": 1500,
+      "title": "The Ultimate Bug King - Kernel Singularity",
+      "realm": "CSharpEmpire",
+      "level": 1500,
+      "language": "CSharp",
+      "bugCount": 15,
+      "boss": "Ultimate Bug King",
+      "xp": 100000,
+      "gold": 50000,
+      "rewardTitle": "Supreme Debugger",
+      "rewardWeapon": "Debugger Core"
+    }
+  ]
+}
